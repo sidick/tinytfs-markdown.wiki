@@ -1,1 +1,1 @@
-Welcome to the tinytfs-markdown wiki!
+Welcome to the tinytfs wiki!
